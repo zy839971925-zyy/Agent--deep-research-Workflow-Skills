@@ -20,7 +20,7 @@
 
 Distinguish model capability, product/harness capability, connected tools, storage persistence, and user authorization. Web, files, private connectors, local repository, shell/code execution, media inspection, computer use, subagents, scheduling, and durable storage can vary by environment.
 
-Do not assume a capability because another ChatGPT/Codex surface supports it. If the most direct surface is unavailable, use the best available route and narrow confidence or deliverable where necessary.
+Do not assume a capability because another product or session supports it. If the most direct surface is unavailable, use the best available route and narrow confidence or deliverable where necessary.
 
 An attached ZIP supplies instructions but does not automatically install a persistent Skill or grant external tools.
 
@@ -72,9 +72,9 @@ This Skill is the process/orchestration layer. Use specialist Skills when they o
 
 Do not duplicate or override specialist instructions without a task-relevant reason. If two Skills conflict, higher-priority user/system instructions govern; otherwise prefer explicit ownership boundaries and reconcile outputs through the canonical state.
 
-## GPT-6+ and frontier-model runtime adaptation
+## Adapting to the current runtime
 
-For GPT-6-generation and later models, including current Claude frontier models, adapt to actual runtime capabilities rather than hard-coding model versions. Use persisted reasoning when stable, compact when context becomes noisy, delegate when independent exploration or specialist work improves coverage, and move deterministic filtering or aggregation into code where available. Do not force fixed agent counts or uniform maximum reasoning effort across mechanical phases.
+Check only the capabilities this task needs. Keep provider-specific controls in the host integration. If context is tight, preserve current evidence, constraints and the next unresolved check. If workers are unavailable, test alternatives serially without claiming independent review. Use code for deterministic checks when available, and verify the result separately from the tool invocation.
 
 ## Failures, triggers, and retries
 

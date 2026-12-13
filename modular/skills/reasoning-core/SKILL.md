@@ -23,7 +23,7 @@ Always available for substantive tasks. Start light; load only the references ne
 - [`human-context-and-interpretation`](references/human-context-and-interpretation.md) — Load only when the active gap matches one of: human-context, interpretation, statement.
 - [`worked-examples`](references/worked-examples.md) — Load only when the active gap matches one of: examples, workflow-example.
 
-- [`model-adaptation`](references/model-adaptation.md) — Load when GPT-6+ and current frontier-model/runtime behavior, compute allocation, delegation, or compaction materially affects the route.
+- [`model-adaptation`](references/model-adaptation.md) — Load when a demonstrated limitation or change in tools, context, delegation or execution alters what can be verified.
 
 ## Modular boundary
 

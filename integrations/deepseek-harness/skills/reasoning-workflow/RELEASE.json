@@ -1,15 +1,16 @@
 {
   "name": "reasoning-workflow",
-  "version": "3.2.0",
-  "release_date": "2026-11-19",
-  "baseline_version": "3.1.0",
-  "baseline_package_sha256": "aed5255c4a41d20a6e5d9fb82a6adeca05904b85357bf861df1781af423570da",
+  "version": "3.3.0",
+  "release_date": "2026-12-13",
+  "baseline_version": "3.2.0",
+  "baseline_package_sha256": "a0017b93bba22ce65e0f9be4c52a4ab61691f72ae148cb1bb5279fd2f08248b1",
   "model_entry": "SKILL.md",
   "test_entry": "tests/run_all.py",
   "automatic_install": false,
   "remote_published": false,
   "model_compliance_evaluated": false,
   "distribution_variant": "main-integrated",
-  "integration_notes": "docs/RELEASE_3.2.0.md",
-  "behavior_smoke_evaluated": true
+  "integration_notes": "docs/RELEASE_3.3.0.md",
+  "behavior_smoke_evaluated": false,
+  "baseline_commit": "c4de05def470714bbf1a913c918527d65e3483da"
 }

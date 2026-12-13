@@ -218,6 +218,24 @@ class RoutingContracts(unittest.TestCase):
                     self.assertIn("ultra-research", ids)
                 self.assertLessEqual(len(ids), route_task(p)["reference_phase_limit"])
 
+    def test_research_chooser_loads_live_gap_without_forcing_receipts(self):
+        index = json.loads((ROOT / "routing-index.json").read_text())
+        cases = {
+            "rival-explanation": "deep-research-loop",
+            "threshold": "research-closure",
+            "as-of-audit": "research-packet-v2",
+        }
+        for tag, expected in cases.items():
+            with self.subTest(tag=tag):
+                p = profile(active_gap_tags=[tag])
+                refs = select(index, route_task(p), p, [])
+                ids = {r["reference_id"] for r in refs}
+                self.assertIn(expected, ids)
+                self.assertIn("ultra-research", ids)
+                self.assertEqual("research-packet-v2" in ids, tag == "as-of-audit")
+                for r in refs:
+                    self.assertTrue((ROOT / r["path"]).is_file())
+
     def test_custom_index_missing_ultra_overlay_explains_failure(self):
         p = profile()
         index = json.loads((ROOT / "routing-index.json").read_text())

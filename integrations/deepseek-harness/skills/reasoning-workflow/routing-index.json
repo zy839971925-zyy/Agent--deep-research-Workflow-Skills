@@ -746,6 +746,67 @@
       "context_cost_class": "low",
       "default_priority": 50,
       "on_demand_only": true
+    },
+    {
+      "id": "deep-research-loop",
+      "family": "deep-research",
+      "path": "references/deep-research-loop.md",
+      "load_when_tags": [
+        "research-loop",
+        "pivotal-claim",
+        "rival-explanation",
+        "research-stagnation"
+      ],
+      "typical_depth": [
+        "deep",
+        "max",
+        "ultra"
+      ],
+      "machine_enforced": false,
+      "context_cost_class": "low",
+      "default_priority": 4
+    },
+    {
+      "id": "research-packet-v2",
+      "family": "deep-research",
+      "path": "references/research-packet-v2.md",
+      "load_when_tags": [
+        "research-packet-v2",
+        "snapshot-replay",
+        "as-of-audit",
+        "lineage-audit"
+      ],
+      "typical_depth": [
+        "standard",
+        "deep",
+        "max",
+        "ultra"
+      ],
+      "machine_enforced": false,
+      "context_cost_class": "low",
+      "default_priority": 4,
+      "on_demand_only": true
+    },
+    {
+      "id": "research-closure",
+      "family": "deep-research",
+      "path": "references/research-closure.md",
+      "load_when_tags": [
+        "completeness",
+        "research-stop",
+        "threshold",
+        "evidence-adequacy"
+      ],
+      "typical_depth": [
+        "standard",
+        "deep",
+        "max",
+        "ultra"
+      ],
+      "machine_enforced": false,
+      "context_cost_class": "low",
+      "default_priority": 4,
+      "on_demand_only": true
     }
   ]
 }

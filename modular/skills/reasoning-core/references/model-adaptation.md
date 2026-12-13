@@ -1,67 +1,36 @@
-# Model adaptation for GPT-6+ and current frontier models
+# Adapting to an unfamiliar model or host
 
-**Trigger:** A frontier model, model family, or host runtime materially changes the available reasoning effort, context, tools, parallelism, persistence, or presentation surface.
+Use when a capability, limitation or observed failure changes what can be done. For a routine request, no capability survey is needed.
 
-**Reads:** the user's objective and depth, actual model/runtime identity when exposed, available tools and limits, context pressure, current research state, and observed failure modes.
+## Keep the outcome fixed; vary the means
 
-**Updates:** phase allocation, scaffold strength, context disclosure, delegation, serial fallback, and presentation strategy.
+A model label is not an operating environment. Keep the host-selected model unless explicitly changed through supported controls. A request for Ultra changes the investigation, not the provider, price approval, context length, permissions or number of workers. Do not infer reasoning quality, latency or tool access from a product name.
 
-**May invalidate:** model-name assumptions, fixed long plans, uniform maximum effort, unnecessary repetition, or an instruction that presumes an unavailable host feature.
+For each capability that matters, distinguish what the provider **documents**, what this session **exposes**, what is **authorized for this target**, and what an actual run **returned**. A returned record must still be relevant and current. Do not probe unrelated files or services to fill out a capability inventory.
 
-**Exit:** the workflow matches capabilities actually exposed by the current host while preserving the research and authorization invariants.
+| Missing or uncertain capability | Useful work that remains | Limit to preserve |
+| --- | --- | --- |
+| Search or a private connector | Use supplied sources; identify the fact and record that would resolve the gap. | Do not claim a current lookup, source coverage or a negative finding. |
+| Full document, image, audio or table access | Analyze inspected portions or an authorized transcript. Seek the missing view if it matters. | A snippet may omit exceptions. A transcript cannot establish an unheard tone or unseen layout. |
+| Code execution or the target device | Inspect the implementation, derive a small test and distinguish predicted from observed behavior. | A clean design is not a successful build, installation or device result. |
+| Parallel workers or an isolated reviewer | Test the strongest live alternative serially, preferably with evidence that can fail differently. | Another pass over the same material is not independent corroboration. |
+| Durable state or delayed execution | Hand off current constraints, evidence locations, outstanding checks and the next safe action when needed. | Do not promise persistence, a scheduled wake or a completed external action. |
+| Native artifact or interactive UI | Give a usable accessible format if allowed. If the requested format matters, flag the gap. | Do not call a preview a delivered file or claim an unavailable interface ran. |
 
-**Related:** [problem framing and effort](problem-framing-and-effort.md), [relationships and systems](relationships-and-systems.md).
+When a missing feature is essential to success, do not silently substitute a weaker task. State the specific unresolved requirement. Do not seek extra permission to compensate for a merely inconvenient method.
 
-**Return:** [root workflow](../SKILL.md) → Task Profile / routing.
+## Adapt to a demonstrated failure
 
-## Principle: capability-first, model-aware
+- **The answer is plausible but wrong.** Return to the premise with the largest downstream effect. Seek an observation that would favor the alternative. If the claim is universal, test the boundary and justify coverage rather than adding examples.
+- **The answer keeps growing without changing.** Keep the best-supported conclusion and ask which remaining fact could alter it. Switch methods if the next search shares the same blind spot. Drop context that supplies neither evidence nor constraints.
+- **A correction was lost.** Recover the latest direct request and the surviving constraints. Recheck dependent work against the changed premise; preserve unaffected results.
+- **Context is shrinking.** Retain the objective, relevant versions and permissions to recheck, decisions, source locators, unresolved contradictions, known dead ends and next discriminating test. Reopen decisive sources after a handoff. Save no credentials or private reasoning.
+- **A specialist is available.** Let it handle its domain method, not change the user's objective. Use distinct workers only when permitted and useful. Check pivotal findings against their evidence before merging. Repeated reports from one origin remain one observation.
 
-Target GPT-6-generation and later systems, including current Claude 5.5/5.1-class models where available. These are target examples, not proof that a particular model or product exposes a capability or performs a task better. Do not preserve a GPT-5 compatibility target by default, create model-name branches, or infer behavior from a marketing label.
+## Migrating an integration
 
-Adapt to the *observed model-plus-harness* pair. A model can reason about a tool it cannot call; a CLI may support agents while the API or consumer chat does not; a product may use a different model for its Research mode. A skill instruction cannot install a tool, grant access, enforce a permission boundary, guarantee persistence, or force an interactive UI.
+Keep provider-specific effort controls, tool-call history, state transport and retries in the adapter that actually owns them. Recheck the current first-party API contract. Never invent missing tool results or round-trip protected fields through a user-facing prompt. Reconcile any pending action before resuming or replaying it.
 
-Strong models benefit from clear outcomes, epistemic invariants, and room to choose tactics. Keep procedural structure where it protects a material transition, prevents a known failure, or makes work recoverable. Do not remove scaffolding merely because the model is newer, and do not add model-specific personality claims without direct, task-relevant evidence.
+Compare the old and new setup on matched tasks. Separate failure to discover the skill from failure to use it after activation. Pin task inputs, available evidence, tools, permissions and budget where possible; change one intervention at a time. Include a case that should remain a direct answer and one that should decline an unsupported claim. Evaluate observable correctness, evidence support, scope, completion and measured costs where available. A structural check cannot establish better reasoning.
 
-## Inspect the live capability surface
-
-Before planning tool-dependent work, establish only what the current interface actually shows:
-
-- search, webpage retrieval, citation display, file/PDF reading, code execution, data analysis, and connected sources;
-- reasoning-effort controls, context limits or compaction behavior, and whether state can be saved outside the conversation;
-- independent agents, their tool and permission scope, and whether they can run concurrently;
-- charts, diagrams, artifacts, interactive elements, or host-provided widgets;
-- account, plan, workspace, region, and administrator limits that are visible or documented.
-
-Treat unknown features as unavailable for this run. Continue with supplied information and available methods; mark the exact consequential gap rather than describing a planned tool call as completed.
-
-## Allocate effort by epistemic leverage
-
-Use the strongest available reasoning for the work whose error would propagate: reconstructing a disputed frame, identifying decisive dependencies, designing a discriminating observation, reconciling independent evidence, assessing causal claims, and synthesizing limitations. Delegate or use cheaper processing for bounded extraction, metadata normalization, deduplication, formatting, or mechanical comparison only when the host actually supports it and the output remains inspectable.
-
-Depth governs the breadth and persistence of inquiry, not uniform maximum compute. After a major reframe, rebuild from the user’s objective and retained evidence instead of carrying forward a provisional answer as settled. Use a provisional synthesis to expose evidence gaps, then deliberately search for those gaps—including a plausible adverse result—rather than merely confirming the draft.
-
-## Context and recoverable state
-
-Progressively load the entry point, active family, and only the references that address a live gap. More context is useful when it contains decision-bearing evidence or constraints, not simply because a model accepts a larger prompt.
-
-For a long task, preserve a compact external or conversation-visible evidence packet when the host supports it: question and scope; current frame; pivotal claims; source locators and decisive passages; source-family/dependency notes; conflict and uncertainty; closed or failed routes; next discriminating target. Do not depend on hidden chain-of-thought, a subagent's unreturned context, or a promise that compaction preserves every tool result.
-
-## Delegation and serial Ultra
-
-Use agents only when the current harness exposes them and independent branches could materially improve coverage, speed, or error independence. Give each worker a self-contained question, scope, seed evidence, named gap, permitted sources/tools, and a compact evidence-return format. The root researcher evaluates source independence and resolves conflicts; agent consensus is not corroboration.
-
-If agents are absent, run justified branches serially: complete one useful evidence route, update the research frontier, then select the next route. Preserve Ultra’s broader reframing and cross-checking; do not pretend work was parallel or lower the depth merely because the host has one conversation thread.
-
-## Presentation surfaces
-
-When the host supports an interactive chart, comparison, diagram, or artifact, prefer it only if the structure helps the user inspect relationships, trade-offs, or dense data. Keep simple factual answers in text. Use a clear text/table fallback when the UI is unavailable; do not imply that a skill can invoke an Apps SDK widget, artifact, or chart without a supported host capability.
-
-## Tune from observed failures, not stereotypes
-
-Change scaffolding locally when the workflow misses a real obligation, loses context, over-searches, over-plans, delegates unnecessarily, or repeats verification without changing the answer. Keep the semantic contract fixed: answer the real question; distinguish observation, inference, and unknown; preserve provenance and boundaries; use tools only as available and authorized; and do not claim unperformed work.
-
-A newer model is not itself evidence of better research. Claims about quality, reliability, cost, or latency require task-relevant evaluation; official product documentation establishes feature availability, not measured performance gains.
-
-[← Return to root workflow](../SKILL.md)
-
-For provider migrations keep the common entry stable. Check the current provider docs for supported effort, history format and signed tool results. On a fresh version, compare the same tasks, observable outcomes, latency and actual cost before retaining model-specific scaffolding.
+[Return to the skill](../SKILL.md)

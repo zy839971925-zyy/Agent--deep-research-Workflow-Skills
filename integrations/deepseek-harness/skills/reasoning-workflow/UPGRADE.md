@@ -1,5 +1,13 @@
 # Reasoning Workflow — upgrade and migration
 
+
+## 3.2.0 → 3.3.0
+
+- Replace the skill folder as a unit, keeping either the full Portable or compact Runtime edition and a recoverable 3.2.0 copy. Keep one active entry for the same skill name. The installed skill does not choose an API model, grant host permissions, or modify ongoing task instructions.
+- Human-readable research guidance now starts at [deep research](references/deep-research-loop.md). Existing v1 evidence packets still work; [v2 receipts](references/research-packet-v2.md) are an optional new format, not an automatic migration.
+- Retain task evidence and saved work. Re-run the prepare step under the updated routing index instead of reusing a stale route fingerprint. Existing saved proofs and reviewed artifacts are not invalidated merely by installing the skill.
+- The compact Runtime excludes development fixtures and full package build tooling. Use the public source checkout for comparisons and release tests.
+
 ## 3.0.0 → 3.0.1
 
 - Replace the complete Portable directory with the 3.0.1 package; keep references, tests, schemas, and scripts together. No schema migration is required.
@@ -18,7 +26,7 @@
 
 - Replace the complete Portable Skill directory with the complete 2.2.0 directory; keep a backup for rollback. Do not mix a new entry point with old references or scripts.
 - Research guidance adds a compact frontier, gap-driven citation tracing, targeted post-draft gap search, and optional cross-study/model/benchmark comparison. Load these only when triggered.
-- Active model guidance targets GPT-6+ and current frontier models by observed capability, not GPT-5.6 compatibility or model-name stereotypes. Host profiles distinguish Codex, Claude Code, and app chat. Search, agents, connectors, and UI remain separate host/account settings; serial Ultra is the fallback without agents.
+- The historical 2.2 guidance targeted a named model generation. This targeting is superseded by the model-neutral 3.3 guidance. Host profiles distinguish Codex, Claude Code, and app chat. Search, agents, connectors, and UI remain separate host/account settings; serial Ultra is the fallback without agents.
 - Standalone Modular Deep Research now includes its information-target navigation reference and comparative synthesis. Modular remains instruction-only; it does not gain Portable's router, runtime scripts, or cross-Family state.
 - Regenerate recorded routes against the current package as before. This release does not install tools, connect accounts, or grant authority. Model-compliance and research-quality evaluation remain unevaluated.
 - The local archive is generated deterministically. Tests do not rewrite tracked receipts by default. Run archive parity and checksums before distributing.
@@ -35,7 +43,7 @@ See [中文修复与升级说明](https://github.com/zy839971925-zyy/Agent--deep
 - `parallel_policy=forbidden` requires actual ordering, not missing or different group labels. Use serial mode or acyclic `starts_after`/dependency constraints; otherwise replan.
 - Host evidence resolvers for promoted Tier2/3 records must implement `resolver(ref, role=..., record=...)`; boolean-only legacy callbacks fail closed for promotion, not for ordinary Tier1 evidence. See the [host adapter](references/host-adapter.md#learning-evidence-admission).
 
-## Install without replacing the original
+## Historical side-by-side installation
 
 Keep this directory as a separate version. Make `SKILL.md` the model-facing entry; keep `references/`, `families/`, `schemas/` and `scripts/` next to it. The original audited directory is not modified by this release. No install script, account connection, global Python change or automatic canonical migration is performed.
 
@@ -92,7 +100,7 @@ A host must authenticate executor/attempt, obtain current ledger/lease/authority
 
 Review records/evidence must come from trusted reviewed storage. Fingerprints/digests establish identity, not correctness, independent authorship, source reliability or genuine fresh context. Unknown exposure cannot claim fresh-context credit. The bridge explicitly reports `host_execution_verified=false`.
 
-## What has and has not been tested
+## Historical 2.x/3.0 evaluation boundary
 
 The release has a deterministic real-code regression suite using synthetic data, real schemas and original-style CLI entry points. Read `tests/results/summary.json`, `cli_receipts.json` and `TEST_REPORT.md`. It exercises legal controls and previous failure shapes, plus review/delivery composition.
 

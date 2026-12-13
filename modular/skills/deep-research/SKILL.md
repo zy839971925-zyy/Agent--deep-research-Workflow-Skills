@@ -15,6 +15,9 @@ When a material ambiguity may change the research path or recommendation, first 
 
 
 ## Progressive references
+- [deep-research-loop](references/deep-research-loop.md) — Start here for consequential investigations; choose a discriminating observation and reconcile evidence before writing.
+- [research-closure](references/research-closure.md) — Choose a completion test that matches the kind of claim.
+- [research-packet-v2](references/research-packet-v2.md) — Optional local replay when a pivotal evidence trail must survive handoff.
 - [research-to-report](references/research-to-report.md) — Turn a discriminating search into a report with bounded, traceable claims.
 - [`research-modes-and-methods`](references/research-modes-and-methods.md) — Load when a material investigation is real-world/empirical, pre-build architecture, or hybrid.
 - [`inquiry-and-research`](references/inquiry-and-research.md) — Load only when the active gap matches one of: deep-research, evidence-need, research-loop, frame-discovery.

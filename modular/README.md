@@ -1,8 +1,8 @@
-# Reasoning Workflow 3.2.0 — Modular edition
+# Reasoning Workflow 3.3.0 — Modular edition
 
 [English](README.md) · [简体中文](README.zh-CN.md)
 
-The Modular edition splits the six workflow Families into independently installable instruction-only Agent Skills. Use it when the host already handles skill discovery/routing well, or when a task needs only a focused subset. The shared research method is versioned with Portable 3.2.0; Modular is not six complete replacements for the governing Portable Skill.
+The Modular edition splits the six workflow Families into independently installable Agent Skills. The Deep Research module also carries a dependency-free, optional local receipt checker. Use it when the host already handles skill discovery/routing well, or when a task needs only a focused subset. The shared research method is versioned with Portable 3.3.0; Modular is not six complete replacements for the governing Portable Skill.
 For material investigations, infer from the scenario whether evidence should concern real-world outcomes, pre-build engineering/architecture, or both; users do not need to label the lane. The host-selected model remains the default. Automatically infer workflow depth from the task, while preserving explicit user depth requests; Ultra is a workflow-effort choice, not a model switch.
 
 - `reasoning-core` — framing, representation, decomposition, relationships, hypotheses, interpretation
@@ -12,9 +12,11 @@ For material investigations, infer from the scenario whether evidence should con
 - `audit-verification` — verification, independent review, evaluator validity, effectiveness
 - `workflow-learning` — maintenance-plane CAPA and evidence-gated learning
 
-Each Skill contains its Family instructions and only the references it owns. The standalone Deep Research Skill includes its information-target navigation and research-mode references; Reasoning Core includes the clarification gate. Shared methods are mirrored where needed; the Python router, schemas, runtime helpers, and cross-Family state remain in Portable.
+Each Skill contains its Family instructions and only the references it owns. The standalone Deep Research Skill includes the research loop, scoped completion tests, information-target navigation, research modes and optional research receipts; Reasoning Core includes the clarification gate. Shared methods are mirrored where needed; the Python router, schemas, runtime helpers, and cross-Family state remain in Portable.
 
 ## Host installation
+
+Install only one skill named `deep-research`. [DemoLab uses the same name](https://github.com/google-gemini/demolab/blob/482f4ef68d6faf4daca4443aca7a63d073f8f21d/skills/deep-research/SKILL.md). To keep DemoLab, use our `reasoning-workflow` Portable or Runtime instead of this same-named module, or verify the active path after choosing one.
 
 | Host | Suggested installation |
 | --- | --- |

@@ -9,7 +9,6 @@ const RESOURCE_BASE = {
   kind: 'directory',
   path: fileURLToPath(new URL('./skills/reasoning-workflow/', import.meta.url)),
 }
-const DESCRIPTION = 'Default silent workflow for everyday questions, research, writing, design and engineering. Match effort to the request, resolve costly ambiguity, find specialist resources and verify the requested outcome. Explicitly selectable with “调用我的 workflow skills”.'
 const INVOCATION = { modelInvocable: true, userInvocable: true }
 
 // DeepSeek Harness @deepseek-ai/dsh-skill currently defines BUNDLED_SKILL_RANK as 600.
@@ -18,7 +17,6 @@ const BUNDLED_SKILL_RANK = 600
 
 const candidate = {
   name: SKILL_NAME,
-  description: DESCRIPTION,
   invocation: INVOCATION,
   provider: PROVIDER_NAME,
   source: 'bundled',
@@ -27,25 +25,31 @@ const candidate = {
   locator: SKILL_URL,
 }
 
-async function loadSkillBody() {
+async function loadSkill() {
   const raw = await readFile(SKILL_URL, 'utf8')
-  const match = raw.match(/^---\r?\n[\s\S]*?\r?\n---\r?\n([\s\S]*)$/)
+  const match = raw.match(/^---\r?\n([\s\S]*?)\r?\n---\r?\n([\s\S]*)$/)
   if (!match) throw new Error('Bundled Reasoning Workflow SKILL.md is missing valid YAML frontmatter')
-  return match[1].trim()
+  const description = match[1].match(/^description: ([^\r\n]+)$/m)?.[1]?.trim()
+  if (!description) throw new Error('Bundled Reasoning Workflow SKILL.md must have a one-line description')
+  return { description, content: match[2].trim() }
 }
 
 const provider = {
   name: PROVIDER_NAME,
-  list: () => Promise.resolve([candidate]),
+  async list() {
+    const { description } = await loadSkill()
+    return [{ ...candidate, description }]
+  },
   async get() {
+    const { description, content } = await loadSkill()
     return {
       name: candidate.name,
-      description: candidate.description,
+      description,
       invocation: candidate.invocation,
       provider: candidate.provider,
       source: candidate.source,
       resourceBase: RESOURCE_BASE,
-      content: await loadSkillBody(),
+      content,
     }
   },
 }

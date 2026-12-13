@@ -5,6 +5,9 @@ Activate for material evidence depth, frame uncertainty, multi-source verificati
 > Return to the governing router after the current module. `Related` never means auto-load.
 
 ## References
+- [Deep research loop](../references/deep-research-loop.md) — Choose a discriminating observation and reconcile sources before writing.
+- [Completion tests](../references/research-closure.md) — Match the finish line to a fact, exhaustive set, disagreement, causal inference or decision.
+- [Optional v2 receipts](../references/research-packet-v2.md) — Preserve a locally replayable evidence trail for pivotal claims.
 - [research-to-report](../references/research-to-report.md) — Turn a discriminating search into a report with bounded, traceable claims.
 - [`research-modes-and-methods`](../references/research-modes-and-methods.md) — Load when the investigation concerns real-world evidence, pre-build technical architecture, or a hybrid outcome-to-system decision.
 - [`inquiry-and-research`](../references/inquiry-and-research.md) — Load only when the active gap matches one of: deep-research, evidence-need, research-loop, frame-discovery.

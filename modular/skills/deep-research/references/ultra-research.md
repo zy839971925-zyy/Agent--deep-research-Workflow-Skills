@@ -18,6 +18,8 @@
 
 ## What Ultra means
 
+Start with the [research loop](deep-research-loop.md) and use this overlay where reframing or stronger evidence would materially change the result.
+
 Ultra is not Max with more rigid process. Max asks whether the current research trajectory has been pursued to the maximum useful depth. Ultra asks whether the trajectory itself may be too narrow, path-dependent, or blind to a different framing.
 
 Ultra allows substantially more reasoning and research budget. The marginal budget should usually go first to useful breadth and explanatory depth: reframe the problem, discover hidden relationships, inspect adjacent systems, generate alternative mechanisms, cross domains, widen evidence ecosystems, and test whether the original research path was too narrow. Verification still matters, but concentrate it on pivotal claims, fragile dependencies, contradictions, and high-consequence conclusions instead of turning Ultra into a verification-heavy mode.

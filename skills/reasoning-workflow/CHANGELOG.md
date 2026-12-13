@@ -1,5 +1,9 @@
 # Changelog
 
+## 3.3.0 (2026-12-13)
+
+Model-neutral research redesign: hypothesis-discriminating retrieval, completion standards, uncertainty-aware synthesis, v2 snapshot receipts, compact runtime build and transfer evaluation. See [release notes](docs/RELEASE_3.3.0.md).
+
 ## 3.2.0 · 2026-11-19
 
 Adds targeted engineering acceptance, reference discovery, research reporting, reader-aware writing and focused interviews. Fixes standalone validation, unknown routing signals and the DSH index. [Release notes](docs/RELEASE_3.2.0.md).

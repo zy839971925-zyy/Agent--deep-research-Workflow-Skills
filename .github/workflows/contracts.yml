@@ -23,6 +23,7 @@ jobs:
         run: |
           python -m compileall -q skills/reasoning-workflow/scripts
           python -m unittest discover -s tests -v
+          python -B -m unittest discover -s evals/transfer -v
       - name: Run Portable Skill regression suite (non-mutating)
         run: python skills/reasoning-workflow/tests/run_all.py
       - name: Test bundled provider
@@ -32,6 +33,7 @@ jobs:
           release=$(python -c 'import json; print(json.load(open("skills/reasoning-workflow/RELEASE.json"))["version"])')
           archive="dist/reasoning-workflow-${release}.zip"
           python skills/reasoning-workflow/tests/check_package.py --archive "$archive"
+          python scripts/build_runtime_bundle.py --check
           python skills/reasoning-workflow/scripts/build_distribution.py
           git diff --exit-code -- dist skills/reasoning-workflow/SHA256SUMS
           unpack=$(mktemp -d)

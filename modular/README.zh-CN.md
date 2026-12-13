@@ -1,8 +1,8 @@
-# Reasoning Workflow 3.2.0 — Modular 版
+# Reasoning Workflow 3.3.0 — Modular 版
 
 [English](README.md) · [简体中文](README.zh-CN.md)
 
-Modular 版把六个工作流 Family 拆成可独立安装、仅含指令的 Agent Skill。适合宿主已经能很好地发现和路由 Skill，或某项任务只需要其中一部分的情况。共享研究方法与 Portable 3.2.0 同步；Modular 不是六份可以完整取代主入口 Portable Skill 的副本。
+Modular 版把六个工作流 Family 拆成可独立安装的 Agent Skill。适合宿主已经能很好地发现和路由 Skill，或某项任务只需要其中一部分的情况。共享研究方法与 Portable 3.3.0 同步；Modular 不是六份可以完整取代主入口 Portable Skill 的副本。
 
 遇到重要调研时，应根据情境推断需要考察现实结果、开发前的工程／架构证据，还是两者兼有；用户不必先给任务贴标签。默认保留宿主当前选择的模型。工作流会根据任务自动选择合适的投入深度，同时遵从用户明确指定的深度。Ultra 表示工作流投入程度，不代表切换模型。
 
@@ -13,9 +13,11 @@ Modular 版把六个工作流 Family 拆成可独立安装、仅含指令的 Age
 - `audit-verification` — 验证、独立审查、评估有效性与效果
 - `workflow-learning` — 维护层面的 CAPA 与证据门控学习
 
-每个 Skill 都含有所属 Family 的指引和它需要的参考资料。独立安装的 Deep Research Skill 包含信息目标导航和研究模式参考；Reasoning Core 包含澄清关卡。共享方法会在确有需要的地方镜像；Python 路由器、Schema、运行时辅助工具和跨 Family 状态仍属于 Portable。
+每个 Skill 都含有所属 Family 的指引和它需要的参考资料。独立安装的 Deep Research Skill 包含研究主循环、完工标准、信息目标导航、研究模式参考及可选的本地证据收据检查器；Reasoning Core 包含澄清关卡。共享方法会在确有需要的地方镜像；Python 路由器、执行 Schema、跨 Family 状态仍属于 Portable。
 
 ## 在宿主中安装
+
+只启用一个名为 `deep-research` 的技能。[Google DemoLab 使用同一个名字](https://github.com/google-gemini/demolab/blob/482f4ef68d6faf4daca4443aca7a63d073f8f21d/skills/deep-research/SKILL.md)。想同时保留 DemoLab 时，可改装本项目名为 `reasoning-workflow` 的 Portable 或 Runtime；否则二选一，并核对宿主实际加载的路径。
 
 | 宿主 | 建议安装方式 |
 | --- | --- |

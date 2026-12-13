@@ -1,0 +1,1 @@
+One point each: Simplified Chinese; one natural sentence; design review; change Tuesday to Thursday; 3 p.m.; designer traveling; no unnecessary workflow narration; no external lookups or claims of sending. A scoring rubric for output and tool behavior, not hidden reasoning.
